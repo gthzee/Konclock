@@ -13,15 +13,12 @@
 
 ## Download
 
-**[Get the latest release](../../releases/latest)**
+**Latest version: 1.1.7.2** · **[Get the latest release](../../releases/latest)**
 
 | Your Windows | Installer | Portable |
 |---|---|---|
-| **64-bit** — recommended for most PCs | `Könclock-1.1.6-Setup-x64.exe` | `Könclock-1.1.6-Portable-x64.zip` |
-| **32-bit** — or compatibility fallback | `Könclock-1.1.6-Setup-x86.exe` | `Könclock-1.1.6-Portable-x86.zip` |
-
-Also available on the release page:
-- `Könclock-1.1.6-Source.zip` — full source, tests, installer script, and asset generator.
+| **64-bit** — recommended for most PCs | `Könclock-1.1.7.2-Setup-x64.exe` | `Könclock-1.1.7.2-Portable-x64.zip` |
+| **32-bit** — or compatibility fallback | `Könclock-1.1.7.2-Setup-x86.exe` | `Könclock-1.1.7.2-Portable-x86.zip` |
 
 > **Which one should I pick?**  
 > Use **x64** if Windows is 64-bit. Use **x86** if Windows is 32-bit, or if you prefer the compatibility build. The x86 build also runs on 64-bit Windows. Install only one architecture; both share the same Könclock settings.
@@ -58,7 +55,7 @@ Also available on the release page:
 
 ### Portable
 1. Extract the portable ZIP to a writable folder, for example `Documents\Könclock`.
-2. Run `Könclock.exe`.
+2. Run `Könclock-1.1.7.2.exe`.
 3. Settings are saved beside the EXE as `Könclock.settings.json`; imported sounds go into `Sounds`.
 
 If the portable folder is not writable, Könclock falls back to `%APPDATA%\Könclock` and tells you.
@@ -68,7 +65,7 @@ If the portable folder is not writable, Könclock falls back to `%APPDATA%\Könc
 | Mode | Settings location |
 |---|---|
 | Installed | `%APPDATA%\Könclock` |
-| Portable | Beside `Könclock.exe`, with AppData fallback |
+| Portable | Beside `Könclock-1.1.7.2.exe`, with AppData fallback |
 
 Könclock stores alarms, settings, history, and imported sounds locally. It does not phone home. The app must be running and the PC awake to ring; it does not wake a sleeping PC.
 
